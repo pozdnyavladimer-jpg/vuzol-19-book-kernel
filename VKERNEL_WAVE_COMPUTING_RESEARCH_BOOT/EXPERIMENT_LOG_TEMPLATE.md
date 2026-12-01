@@ -1,0 +1,28 @@
+# Experiment Log
+
+- Experiment ID:
+- Date:
+- Code commit:
+- Research question:
+- Epistemic label (`FACT` / `MODEL` / `HYPOTHESIS`):
+- Medium / simulator:
+- Geometry:
+- Boundary conditions:
+- Grid / resolution:
+- Excitation frequency:
+- Excitation amplitude:
+- Excitation location:
+- Damping:
+- Random seed:
+- Feature extraction method:
+- Gate policy version:
+- Shadow enabled (`yes/no`):
+- Shadow update rule:
+- Baseline:
+- Metrics:
+- Results:
+- Negative results:
+- Limitations:
+- Reproduction command:
+- Artifact paths:
+- Next falsifiable test:
